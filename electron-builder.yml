@@ -1,0 +1,19 @@
+appId: com.audioteamsdesktop.app
+productName: Audio Teams Desktop
+directories:
+  output: dist
+  buildResources: resources
+files:
+  - out/**/*
+extraResources:
+  - from: resources/icon.ico
+    to: icon.ico
+win:
+  target: nsis
+  icon: resources/icon.ico
+  forceCodeSigning: false
+nsis:
+  oneClick: true
+  allowToChangeInstallationDirectory: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
